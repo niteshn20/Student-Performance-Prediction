@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Student Performance Prediction – .gitignore
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environment ────────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Pytest / coverage ─────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── DataOps runtime outputs (auto-generated, not source) ──────────────────────
+dataops/logs/
+dataops/pipeline_runs/
+
+# ── Misnamed directory (artifact from earlier run) ────────────────────────────
+{app,streamlit_app,tests,saved_models}/
